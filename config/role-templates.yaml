@@ -1,0 +1,37 @@
+# Role templates: one bundle of access per job family.
+# Example values; replace domains, groups and tools with your own.
+# Review with team leads twice a year.
+
+roles:
+  customer-support:
+    org_unit: /Staff/Customer Support
+    groups:
+      - all-staff@example.com
+      - support-team@example.com
+    saas:
+      - Slack
+      - Jira Service Management (agent)
+      - Help desk tool
+    device: standard laptop
+
+  engineering:
+    org_unit: /Staff/Engineering
+    groups:
+      - all-staff@example.com
+      - engineering@example.com
+    saas:
+      - Slack
+      - Jira and Confluence
+      - Source control (via SSO)
+      - Cloud console (read-only until approved)
+    device: developer laptop
+
+  finance:
+    org_unit: /Staff/Finance
+    groups:
+      - all-staff@example.com
+      - finance@example.com
+    saas:
+      - Slack
+      - Accounting system (approval from the finance lead)
+    device: standard laptop
