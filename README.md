@@ -1,5 +1,7 @@
 # Workspace IT Automation
 
+![tests](https://github.com/preziu/workspace-it-automation/actions/workflows/tests.yml/badge.svg)
+
 Python tools that automate the identity side of joiners and leavers in **Google Workspace**, plus a read-only access audit, written for a small IT team that wants repeatable, reviewable changes instead of clicking through the Admin console.
 
 | Tool | What it does |
