@@ -95,7 +95,7 @@ The tests run against an in-memory fake of the Workspace API, locally and in Git
 
 ## Author
 
-Przemysław Ferkaluk, IT Operations & Technical Support Manager. [LinkedIn](https://www.linkedin.com/in/przemys%C5%82aw-ferkaluk-211904328/)
+Przemek Ferkaluk, IT Operations & Technical Support Manager. [LinkedIn](https://www.linkedin.com/in/przemys%C5%82aw-ferkaluk-211904328/)
 
 ## License
 
